@@ -6,8 +6,11 @@
 <img width="643" height="150" alt="image" src="https://github.com/user-attachments/assets/20f3fa20-64ed-4f77-bd24-223155f63f1d" />
 
 
-## tabulation
+## circuit diagram
+<img width="1441" height="332" alt="image" src="https://github.com/user-attachments/assets/6436e5fa-fdfa-4787-bfbb-4b9f9fd28e35" />
 
 ## attach graph sheet
+<img width="1681" height="416" alt="image" src="https://github.com/user-attachments/assets/86ec0961-851b-4860-8bce-c85e1ab64fa5" />
 
 ## result
+<img width="1776" height="572" alt="image" src="https://github.com/user-attachments/assets/4ff9e5c3-934c-45db-ac5a-70bd1fa761a5" />
